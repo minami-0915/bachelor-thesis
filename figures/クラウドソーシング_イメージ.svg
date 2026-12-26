@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="'Noto Sans JP','Yu Gothic','Meiryo',sans-serif"><rect width="1920" height="1080" fill="#fff"/>
+<g transform="translate(892 560) scale(.8) translate(-905 -560)">
+<path d="M730 780A140 140 0 0 1 700 505A150 150 0 0 1 800 330A190 190 0 0 1 1095 370A140 140 0 0 1 1165 580A110 110 0 0 1 1110 780Z" fill="#C1DAFF"/>
+<path d="M885 690H955L968 742H872Z" fill="#97A7FF"/><rect x="845" y="738" width="150" height="14" rx="7" fill="#004AAD"/><rect x="745" y="415" width="350" height="280" rx="18" fill="#004AAD"/><rect x="761" y="431" width="318" height="248" rx="8" fill="#fff"/>
+<rect x="779" y="449" width="282" height="62" rx="10" fill="#E0E9F8"/><rect x="793" y="463" width="34" height="34" rx="8" fill="#004AAD"/><path d="M801 480L808 487L820 473" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="843" y="465" width="150" height="10" rx="5" fill="#97A7FF"/><rect x="843" y="485" width="100" height="10" rx="5" fill="#fff"/>
+<rect x="779" y="524" width="282" height="62" rx="10" fill="#E0E9F8"/><rect x="793" y="538" width="34" height="34" rx="8" fill="#004AAD"/><path d="M801 555L808 562L820 548" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="843" y="540" width="120" height="10" rx="5" fill="#97A7FF"/><rect x="843" y="560" width="140" height="10" rx="5" fill="#fff"/>
+<rect x="779" y="599" width="282" height="62" rx="10" fill="#E0E9F8"/><rect x="793" y="613" width="34" height="34" rx="8" fill="#004AAD"/><path d="M801 630L808 637L820 623" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="843" y="615" width="165" height="10" rx="5" fill="#97A7FF"/><rect x="843" y="635" width="90" height="10" rx="5" fill="#fff"/>
+</g>
+<clipPath id="c1"><circle r="100"/></clipPath><g transform="translate(270 540) scale(1.9)"><circle r="100" fill="#E0E9F8"/><g clip-path="url(#c1)">
+<path d="M-70 110V66Q-70 32 -34 28L-12 24H12L34 28Q70 32 70 66V110Z" fill="#004AAD"/><path d="M-12 8H12V26Q0 40 -12 26Z" fill="#F6CFB2"/><path d="M-12 12Q0 22 12 12V17Q0 27 -12 17Z" fill="#000" opacity=".12"/>
+<ellipse cx="-31" cy="-20" rx="5" ry="7" fill="#F6CFB2"/><ellipse cx="31" cy="-20" rx="5" ry="7" fill="#F6CFB2"/>
+<path d="M-30 -32Q-30 -58 0 -58T30 -32V-14Q28 14 0 16Q-28 14 -30 -14Z" fill="#F6CFB2"/>
+<path d="M-33 -22Q-38 -66 0 -67Q38 -66 33 -22L28 -36Q8 -36 -8 -46Q-16 -36 -28 -34Z" fill="#3B2F2F"/>
+<g fill="#333"><circle cx="-12" cy="-18" r="3"/><circle cx="12" cy="-18" r="3"/></g><path d="M-8 -3Q0 5 8 -3" fill="none" stroke="#333" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="-44" y="44" width="88" height="52" rx="5" fill="#fff" stroke="#004AAD" stroke-width="3"/><circle cy="68" r="6" fill="#5CE1E6"/></g></g>
+<clipPath id="c2"><circle r="100"/></clipPath><g transform="translate(1440 215) scale(1.15)"><circle r="100" fill="#E0E9F8"/><g clip-path="url(#c2)">
+<path d="M-38 -28C-40 -78 40 -78 38 -28L44 36H-44Z" fill="#5A3A2A"/>
+<path d="M-70 110V66Q-70 32 -34 28L-12 24H12L34 28Q70 32 70 66V110Z" fill="#5CB8C4"/><path d="M-12 8H12V26Q0 40 -12 26Z" fill="#F6CFB2"/><path d="M-12 12Q0 22 12 12V17Q0 27 -12 17Z" fill="#000" opacity=".12"/>
+<path d="M-30 -32Q-30 -58 0 -58T30 -32V-14Q28 14 0 16Q-28 14 -30 -14Z" fill="#F6CFB2"/>
+<path d="M-34 -20Q-38 -67 0 -67T34 -20Q28 -40 6 -50Q-14 -34 -34 -20Z" fill="#5A3A2A"/>
+<g fill="#333"><circle cx="-12" cy="-18" r="3"/><circle cx="12" cy="-18" r="3"/></g><path d="M-8 -3Q0 5 8 -3" fill="none" stroke="#333" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="-44" y="44" width="88" height="52" rx="5" fill="#fff" stroke="#004AAD" stroke-width="3"/><circle cy="68" r="6" fill="#5CE1E6"/></g></g>
+<clipPath id="c3"><circle r="100"/></clipPath><g transform="translate(1730 215) scale(1.15)"><circle r="100" fill="#C1DAFF"/><g clip-path="url(#c3)">
+<path d="M-70 110V66Q-70 32 -34 28L-12 24H12L34 28Q70 32 70 66V110Z" fill="#F2B84B"/><path d="M-12 8H12V26Q0 40 -12 26Z" fill="#C98F68"/><path d="M-12 12Q0 22 12 12V17Q0 27 -12 17Z" fill="#000" opacity=".12"/>
+<ellipse cx="-31" cy="-20" rx="5" ry="7" fill="#C98F68"/><ellipse cx="31" cy="-20" rx="5" ry="7" fill="#C98F68"/>
+<path d="M-30 -32Q-30 -58 0 -58T30 -32V-14Q28 14 0 16Q-28 14 -30 -14Z" fill="#C98F68"/>
+<circle cx="-28" cy="-40" r="13" fill="#241C1C"/>
+<circle cx="-18" cy="-55" r="14" fill="#241C1C"/>
+<circle cx="0" cy="-60" r="15" fill="#241C1C"/>
+<circle cx="18" cy="-55" r="14" fill="#241C1C"/>
+<circle cx="28" cy="-40" r="13" fill="#241C1C"/>
+<g fill="#333"><circle cx="-12" cy="-18" r="3"/><circle cx="12" cy="-18" r="3"/></g><path d="M-8 -3Q0 5 8 -3" fill="none" stroke="#333" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="-44" y="44" width="88" height="52" rx="5" fill="#fff" stroke="#004AAD" stroke-width="3"/><circle cy="68" r="6" fill="#5CE1E6"/></g></g>
+<clipPath id="c4"><circle r="100"/></clipPath><g transform="translate(1440 500) scale(1.15)"><circle r="100" fill="#C1DAFF"/><g clip-path="url(#c4)">
+<path d="M-70 110V66Q-70 32 -34 28L-12 24H12L34 28Q70 32 70 66V110Z" fill="#6C7FE8"/><path d="M-12 8H12V26Q0 40 -12 26Z" fill="#E9B48F"/><path d="M-12 12Q0 22 12 12V17Q0 27 -12 17Z" fill="#000" opacity=".12"/>
+<ellipse cx="-31" cy="-20" rx="5" ry="7" fill="#E9B48F"/><ellipse cx="31" cy="-20" rx="5" ry="7" fill="#E9B48F"/>
+<path d="M-30 -32Q-30 -58 0 -58T30 -32V-14Q28 14 0 16Q-28 14 -30 -14Z" fill="#E9B48F"/>
+<path d="M-33 -22Q-38 -66 0 -67Q38 -66 33 -22L28 -36Q8 -36 -8 -46Q-16 -36 -28 -34Z" fill="#2B2B33"/>
+<g fill="#333"><circle cx="-12" cy="-18" r="3"/><circle cx="12" cy="-18" r="3"/></g><path d="M-8 -3Q0 5 8 -3" fill="none" stroke="#333" stroke-width="2.4" stroke-linecap="round"/>
+<g fill="none" stroke="#333" stroke-width="2"><circle cx="-12" cy="-18" r="9"/><circle cx="12" cy="-18" r="9"/><path d="M-3 -18H3"/></g>
+<rect x="-44" y="44" width="88" height="52" rx="5" fill="#fff" stroke="#004AAD" stroke-width="3"/><circle cy="68" r="6" fill="#5CE1E6"/></g></g>
+<clipPath id="c5"><circle r="100"/></clipPath><g transform="translate(1730 500) scale(1.15)"><circle r="100" fill="#E0E9F8"/><g clip-path="url(#c5)">
+<circle cy="-74" r="15" fill="#8A5A34"/>
+<path d="M-70 110V66Q-70 32 -34 28L-12 24H12L34 28Q70 32 70 66V110Z" fill="#E88C8C"/><path d="M-12 8H12V26Q0 40 -12 26Z" fill="#F9D9C0"/><path d="M-12 12Q0 22 12 12V17Q0 27 -12 17Z" fill="#000" opacity=".12"/>
+<ellipse cx="-31" cy="-20" rx="5" ry="7" fill="#F9D9C0"/><ellipse cx="31" cy="-20" rx="5" ry="7" fill="#F9D9C0"/>
+<path d="M-30 -32Q-30 -58 0 -58T30 -32V-14Q28 14 0 16Q-28 14 -30 -14Z" fill="#F9D9C0"/>
+<path d="M-34 -20Q-38 -67 0 -67T34 -20Q28 -40 6 -50Q-14 -34 -34 -20Z" fill="#8A5A34"/>
+<g fill="#333"><circle cx="-12" cy="-18" r="3"/><circle cx="12" cy="-18" r="3"/></g><path d="M-8 -3Q0 5 8 -3" fill="none" stroke="#333" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="-44" y="44" width="88" height="52" rx="5" fill="#fff" stroke="#004AAD" stroke-width="3"/><circle cy="68" r="6" fill="#5CE1E6"/></g></g>
+<clipPath id="c6"><circle r="100"/></clipPath><g transform="translate(1440 785) scale(1.15)"><circle r="100" fill="#E0E9F8"/><g clip-path="url(#c6)">
+<path d="M-70 110V66Q-70 32 -34 28L-12 24H12L34 28Q70 32 70 66V110Z" fill="#4F86C6"/><path d="M-12 8H12V26Q0 40 -12 26Z" fill="#F2C9A5"/><path d="M-12 12Q0 22 12 12V17Q0 27 -12 17Z" fill="#000" opacity=".12"/>
+<ellipse cx="-31" cy="-20" rx="5" ry="7" fill="#F2C9A5"/><ellipse cx="31" cy="-20" rx="5" ry="7" fill="#F2C9A5"/>
+<path d="M-30 -32Q-30 -58 0 -58T30 -32V-14Q28 14 0 16Q-28 14 -30 -14Z" fill="#F2C9A5"/>
+<path d="M-33 -22Q-38 -66 0 -67Q38 -66 33 -22L28 -36Q8 -36 -8 -46Q-16 -36 -28 -34Z" fill="#A9ADB8"/>
+<g fill="#333"><circle cx="-12" cy="-18" r="3"/><circle cx="12" cy="-18" r="3"/></g><path d="M-8 -3Q0 5 8 -3" fill="none" stroke="#333" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="-44" y="44" width="88" height="52" rx="5" fill="#fff" stroke="#004AAD" stroke-width="3"/><circle cy="68" r="6" fill="#5CE1E6"/></g></g>
+<clipPath id="c7"><circle r="100"/></clipPath><g transform="translate(1730 785) scale(1.15)"><circle r="100" fill="#C1DAFF"/><g clip-path="url(#c7)">
+<path d="M-39 -28C-42 -76 42 -76 39 -28V4Q39 12 30 12H-30Q-39 12 -39 4Z" fill="#1F1A1A"/>
+<path d="M-70 110V66Q-70 32 -34 28L-12 24H12L34 28Q70 32 70 66V110Z" fill="#58B99D"/><path d="M-12 8H12V26Q0 40 -12 26Z" fill="#8D5B3F"/><path d="M-12 12Q0 22 12 12V17Q0 27 -12 17Z" fill="#000" opacity=".12"/>
+<path d="M-30 -32Q-30 -58 0 -58T30 -32V-14Q28 14 0 16Q-28 14 -30 -14Z" fill="#8D5B3F"/>
+<path d="M-34 -20Q-38 -67 0 -67T34 -20Q28 -40 6 -50Q-14 -34 -34 -20Z" fill="#1F1A1A"/>
+<g fill="#333"><circle cx="-12" cy="-18" r="3"/><circle cx="12" cy="-18" r="3"/></g><path d="M-8 -3Q0 5 8 -3" fill="none" stroke="#333" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="-44" y="44" width="88" height="52" rx="5" fill="#fff" stroke="#004AAD" stroke-width="3"/><circle cy="68" r="6" fill="#5CE1E6"/></g></g>
+<path d="M485 505H609" stroke="#004AAD" stroke-width="12" stroke-linecap="round"/><path d="M599 481L629 505L599 529Z" fill="#004AAD" stroke="#004AAD" stroke-width="4" stroke-linejoin="round"/>
+<path d="M625 610H501" stroke="#00807C" stroke-width="12" stroke-linecap="round"/><path d="M511 586L481 610L511 634Z" fill="#00807C" stroke="#00807C" stroke-width="4" stroke-linejoin="round"/>
+<text x="555" y="466" font-size="28" font-weight="700" fill="#004AAD" text-anchor="middle">仕事・報酬</text>
+<text x="555" y="664" font-size="28" font-weight="700" fill="#00807C" text-anchor="middle">成果物</text>
+<path d="M1162 505H1286" stroke="#004AAD" stroke-width="12" stroke-linecap="round"/><path d="M1276 481L1306 505L1276 529Z" fill="#004AAD" stroke="#004AAD" stroke-width="4" stroke-linejoin="round"/>
+<path d="M1302 610H1178" stroke="#00807C" stroke-width="12" stroke-linecap="round"/><path d="M1188 586L1158 610L1188 634Z" fill="#00807C" stroke="#00807C" stroke-width="4" stroke-linejoin="round"/>
+<text x="1232" y="466" font-size="28" font-weight="700" fill="#004AAD" text-anchor="middle">仕事・報酬</text>
+<text x="1232" y="664" font-size="28" font-weight="700" fill="#00807C" text-anchor="middle">成果物</text>
+<text x="270" y="800" font-size="42" font-weight="700" fill="#004AAD" text-anchor="middle">依頼者</text>
+<text x="270" y="848" font-size="28" font-weight="500" fill="#4A4A4A" text-anchor="middle">企業・研究者など</text>
+<text x="892" y="800" font-size="38" font-weight="700" fill="#004AAD" text-anchor="middle">クラウドソーシングサービス</text>
+<text x="1585" y="972" font-size="42" font-weight="700" fill="#004AAD" text-anchor="middle">ワーカー</text>
+<text x="1585" y="1020" font-size="28" font-weight="500" fill="#4A4A4A" text-anchor="middle">インターネット上の不特定多数の人々</text>
+</svg>
